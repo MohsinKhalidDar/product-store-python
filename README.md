@@ -1,2 +1,18 @@
-# product-store-python
-A Python mini-project demonstrating OOP concepts through a Product Store system. Includes product creation, total product tracking, price display, and discount calculation using class variables, instance methods, class methods, and static methods.
+# Python Product Store
+
+## Features
+
+-   Add products
+-   Count total products
+-   Calculate discount
+-   Display product information
+
+## How to Run
+
+``` python
+python main.py
+```
+
+## Technologies Used
+
+-   Python OOP
